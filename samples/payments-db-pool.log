@@ -1,0 +1,341 @@
+2026-05-01T10:00:00Z INFO [payments-api] GET /v1/payments/46048 200 in 764ms
+2026-05-01T10:00:03Z INFO [payments-api] GET /v1/payments/65302 200 in 609ms
+2026-05-01T10:00:04Z INFO [checkout-web] Rendered /checkout in 579ms
+2026-05-01T10:00:07Z INFO [auth-svc] Issued token for user 87236
+2026-05-01T10:00:08Z INFO [checkout-web] Session 46421 refreshed
+2026-05-01T10:00:10Z INFO [payments-api] GET /v1/payments/22676 200 in 394ms
+2026-05-01T10:00:13Z INFO [inventory-svc] Reserved 69 items for order 70217
+2026-05-01T10:00:15Z INFO [payments-api] POST /v1/charges 201 in 854ms
+2026-05-01T10:00:17Z INFO [report-worker] Job 19116 finished in 726ms
+2026-05-01T10:00:19Z INFO [payments-api] GET /v1/payments/23238 200 in 892ms
+2026-05-01T10:00:22Z INFO [inventory-svc] Reserved 27 items for order 56566
+2026-05-01T10:00:25Z INFO [payments-api] GET /v1/payments/42087 200 in 551ms
+2026-05-01T10:00:27Z INFO [report-worker] Job 52504 finished in 706ms
+2026-05-01T10:00:28Z INFO [payments-api] POST /v1/charges 201 in 415ms
+2026-05-01T10:00:31Z INFO [inventory-svc] Reserved 51 items for order 75435
+2026-05-01T10:00:34Z INFO [auth-svc] Issued token for user 28301
+2026-05-01T10:00:37Z INFO [inventory-svc] Cache hit ratio 47%
+2026-05-01T10:00:38Z INFO [report-worker] Wrote 15 rows to warehouse
+2026-05-01T10:00:39Z INFO [auth-svc] Issued token for user 60019
+2026-05-01T10:00:42Z INFO [inventory-svc] Reserved 88 items for order 25014
+2026-05-01T10:00:44Z INFO [inventory-svc] Reserved 21 items for order 66985
+2026-05-01T10:00:47Z INFO [inventory-svc] Reserved 81 items for order 23947
+2026-05-01T10:00:50Z INFO [report-worker] Job 59009 finished in 161ms
+2026-05-01T10:00:53Z INFO [payments-api] POST /v1/charges 201 in 505ms
+2026-05-01T10:00:55Z INFO [checkout-web] Rendered /checkout in 251ms
+2026-05-01T10:00:57Z INFO [payments-api] GET /v1/payments/96474 200 in 136ms
+2026-05-01T10:00:58Z INFO [inventory-svc] Cache hit ratio 97%
+2026-05-01T10:00:59Z INFO [inventory-svc] Cache hit ratio 48%
+2026-05-01T10:01:02Z INFO [auth-svc] Issued token for user 39451
+2026-05-01T10:01:05Z INFO [report-worker] Job 38864 finished in 607ms
+2026-05-01T10:01:08Z INFO [payments-api] GET /v1/payments/14117 200 in 74ms
+2026-05-01T10:01:09Z INFO [inventory-svc] Cache hit ratio 17%
+2026-05-01T10:01:12Z INFO [report-worker] Wrote 53 rows to warehouse
+2026-05-01T10:01:13Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:01:14Z INFO [payments-api] GET /v1/payments/54473 200 in 417ms
+2026-05-01T10:01:15Z INFO [report-worker] Wrote 24 rows to warehouse
+2026-05-01T10:01:16Z INFO [payments-api] POST /v1/charges 201 in 832ms
+2026-05-01T10:01:19Z INFO [payments-api] GET /v1/payments/40982 200 in 776ms
+2026-05-01T10:01:21Z INFO [checkout-web] Session 31579 refreshed
+2026-05-01T10:01:21Z WARN [checkout-web] Slow request took 1399ms
+2026-05-01T10:01:23Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:01:24Z INFO [checkout-web] Session 17665 refreshed
+2026-05-01T10:01:25Z INFO [inventory-svc] Reserved 62 items for order 86569
+2026-05-01T10:01:28Z INFO [checkout-web] Rendered /checkout in 525ms
+2026-05-01T10:01:29Z INFO [checkout-web] Session 84668 refreshed
+2026-05-01T10:01:30Z INFO [report-worker] Job 96163 finished in 434ms
+2026-05-01T10:01:32Z INFO [inventory-svc] Reserved 31 items for order 51180
+2026-05-01T10:01:33Z INFO [inventory-svc] Cache hit ratio 2%
+2026-05-01T10:01:36Z INFO [payments-api] GET /v1/payments/37938 200 in 555ms
+2026-05-01T10:01:38Z INFO [payments-api] GET /v1/payments/47353 200 in 383ms
+2026-05-01T10:01:41Z INFO [inventory-svc] Reserved 39 items for order 82692
+2026-05-01T10:01:42Z INFO [checkout-web] Session 24029 refreshed
+2026-05-01T10:01:44Z INFO [inventory-svc] Reserved 27 items for order 54942
+2026-05-01T10:01:46Z INFO [report-worker] Wrote 12 rows to warehouse
+2026-05-01T10:01:48Z INFO [payments-api] GET /v1/payments/27146 200 in 346ms
+2026-05-01T10:01:49Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:01:52Z INFO [checkout-web] Rendered /checkout in 859ms
+2026-05-01T10:01:54Z INFO [checkout-web] Rendered /checkout in 320ms
+2026-05-01T10:01:55Z INFO [checkout-web] Rendered /checkout in 367ms
+2026-05-01T10:01:58Z INFO [checkout-web] Rendered /checkout in 890ms
+2026-05-01T10:01:59Z INFO [checkout-web] Session 63964 refreshed
+2026-05-01T10:02:00Z INFO [inventory-svc] Reserved 49 items for order 24168
+2026-05-01T10:02:02Z INFO [checkout-web] Rendered /checkout in 841ms
+2026-05-01T10:02:03Z INFO [checkout-web] Rendered /checkout in 680ms
+2026-05-01T10:02:04Z INFO [inventory-svc] Cache hit ratio 52%
+2026-05-01T10:02:07Z INFO [inventory-svc] Reserved 23 items for order 44237
+2026-05-01T10:02:09Z INFO [payments-api] GET /v1/payments/66959 200 in 615ms
+2026-05-01T10:02:11Z INFO [auth-svc] Issued token for user 85574
+2026-05-01T10:02:14Z INFO [auth-svc] Issued token for user 80575
+2026-05-01T10:02:17Z INFO [checkout-web] Session 19171 refreshed
+2026-05-01T10:02:20Z INFO [inventory-svc] Reserved 65 items for order 49363
+2026-05-01T10:02:22Z INFO [inventory-svc] Cache hit ratio 71%
+2026-05-01T10:02:24Z INFO [auth-svc] Issued token for user 84593
+2026-05-01T10:02:25Z INFO [inventory-svc] Cache hit ratio 75%
+2026-05-01T10:02:27Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:02:30Z INFO [checkout-web] Rendered /checkout in 295ms
+2026-05-01T10:02:32Z INFO [payments-api] GET /v1/payments/50687 200 in 693ms
+2026-05-01T10:02:33Z INFO [payments-api] GET /v1/payments/72277 200 in 255ms
+2026-05-01T10:02:34Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:02:36Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:02:37Z INFO [auth-svc] Issued token for user 77889
+2026-05-01T10:02:38Z INFO [payments-api] POST /v1/charges 201 in 141ms
+2026-05-01T10:02:41Z INFO [report-worker] Wrote 79 rows to warehouse
+2026-05-01T10:02:44Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:02:45Z INFO [inventory-svc] Cache hit ratio 36%
+2026-05-01T10:02:48Z INFO [inventory-svc] Reserved 41 items for order 54020
+2026-05-01T10:02:49Z INFO [checkout-web] Rendered /checkout in 241ms
+2026-05-01T10:02:50Z INFO [payments-api] POST /v1/charges 201 in 422ms
+2026-05-01T10:02:51Z INFO [checkout-web] Session 86556 refreshed
+2026-05-01T10:02:54Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:02:56Z INFO [report-worker] Job 38760 finished in 504ms
+2026-05-01T10:02:57Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:02:59Z INFO [checkout-web] Rendered /checkout in 408ms
+2026-05-01T10:03:00Z INFO [auth-svc] Issued token for user 70515
+2026-05-01T10:03:02Z INFO [inventory-svc] Reserved 44 items for order 52840
+2026-05-01T10:03:04Z INFO [inventory-svc] Cache hit ratio 61%
+2026-05-01T10:03:07Z INFO [payments-api] POST /v1/charges 201 in 234ms
+2026-05-01T10:03:10Z INFO [payments-api] GET /v1/payments/36130 200 in 258ms
+2026-05-01T10:03:11Z INFO [checkout-web] Session 24993 refreshed
+2026-05-01T10:03:13Z INFO [inventory-svc] Cache hit ratio 78%
+2026-05-01T10:03:16Z INFO [payments-api] GET /v1/payments/24168 200 in 323ms
+2026-05-01T10:03:18Z INFO [report-worker] Wrote 10 rows to warehouse
+2026-05-01T10:03:21Z INFO [checkout-web] Rendered /checkout in 718ms
+2026-05-01T10:03:22Z INFO [report-worker] Job 79827 finished in 360ms
+2026-05-01T10:03:23Z INFO [report-worker] Wrote 63 rows to warehouse
+2026-05-01T10:03:25Z INFO [auth-svc] Issued token for user 33086
+2026-05-01T10:03:28Z INFO [inventory-svc] Cache hit ratio 94%
+2026-05-01T10:03:30Z INFO [checkout-web] Rendered /checkout in 290ms
+2026-05-01T10:03:33Z INFO [report-worker] Wrote 64 rows to warehouse
+2026-05-01T10:03:34Z INFO [auth-svc] Issued token for user 43862
+2026-05-01T10:03:37Z INFO [inventory-svc] Reserved 11 items for order 35042
+2026-05-01T10:03:39Z INFO [auth-svc] Issued token for user 72402
+2026-05-01T10:03:41Z INFO [payments-api] GET /v1/payments/39045 200 in 306ms
+2026-05-01T10:03:43Z INFO [report-worker] Wrote 68 rows to warehouse
+2026-05-01T10:03:46Z INFO [report-worker] Wrote 35 rows to warehouse
+2026-05-01T10:03:47Z INFO [payments-api] GET /v1/payments/25670 200 in 328ms
+2026-05-01T10:03:50Z INFO [checkout-web] Rendered /checkout in 226ms
+2026-05-01T10:03:53Z INFO [report-worker] Wrote 38 rows to warehouse
+2026-05-01T10:03:54Z INFO [inventory-svc] Reserved 17 items for order 80010
+2026-05-01T10:03:55Z INFO [report-worker] Wrote 82 rows to warehouse
+2026-05-01T10:03:57Z INFO [payments-api] GET /v1/payments/47268 200 in 592ms
+2026-05-01T10:03:59Z INFO [checkout-web] Rendered /checkout in 263ms
+2026-05-01T10:04:01Z INFO [auth-svc] Issued token for user 92502
+2026-05-01T10:04:02Z INFO [report-worker] Wrote 16 rows to warehouse
+2026-05-01T10:04:04Z INFO [report-worker] Job 78494 finished in 799ms
+2026-05-01T10:04:06Z INFO [inventory-svc] Cache hit ratio 80%
+2026-05-01T10:04:09Z INFO [payments-api] GET /v1/payments/37659 200 in 645ms
+2026-05-01T10:04:10Z INFO [checkout-web] Rendered /checkout in 570ms
+2026-05-01T10:04:10Z WARN [checkout-web] Slow request took 1461ms
+2026-05-01T10:04:13Z INFO [report-worker] Wrote 30 rows to warehouse
+2026-05-01T10:04:15Z INFO [auth-svc] Issued token for user 40595
+2026-05-01T10:04:18Z INFO [report-worker] Job 25043 finished in 440ms
+2026-05-01T10:04:19Z INFO [inventory-svc] Reserved 22 items for order 17816
+2026-05-01T10:04:22Z INFO [report-worker] Wrote 60 rows to warehouse
+2026-05-01T10:04:25Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:04:28Z INFO [payments-api] POST /v1/charges 201 in 757ms
+2026-05-01T10:04:29Z INFO [checkout-web] Rendered /checkout in 788ms
+2026-05-01T10:04:30Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:04:32Z INFO [payments-api] POST /v1/charges 201 in 361ms
+2026-05-01T10:04:33Z INFO [checkout-web] Session 74942 refreshed
+2026-05-01T10:04:35Z INFO [report-worker] Job 21542 finished in 470ms
+2026-05-01T10:04:36Z INFO [auth-svc] Issued token for user 81118
+2026-05-01T10:04:37Z INFO [report-worker] Wrote 81 rows to warehouse
+2026-05-01T10:04:38Z INFO [checkout-web] Session 27172 refreshed
+2026-05-01T10:04:41Z INFO [auth-svc] Issued token for user 92578
+2026-05-01T10:04:44Z INFO [checkout-web] Session 11792 refreshed
+2026-05-01T10:04:45Z INFO [payments-api] POST /v1/charges 201 in 125ms
+2026-05-01T10:04:48Z INFO [inventory-svc] Cache hit ratio 61%
+2026-05-01T10:04:51Z INFO [checkout-web] Session 88561 refreshed
+2026-05-01T10:04:52Z INFO [payments-api] POST /v1/charges 201 in 796ms
+2026-05-01T10:04:55Z INFO [inventory-svc] Reserved 76 items for order 49132
+2026-05-01T10:04:58Z INFO [auth-svc] Issued token for user 80592
+2026-05-01T10:05:01Z INFO [report-worker] Wrote 25 rows to warehouse
+2026-05-01T10:05:02Z INFO [report-worker] Wrote 6 rows to warehouse
+2026-05-01T10:05:04Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:05:05Z INFO [checkout-web] Session 23154 refreshed
+2026-05-01T10:05:07Z INFO [payments-api] GET /v1/payments/95823 200 in 424ms
+2026-05-01T10:05:09Z INFO [inventory-svc] Cache hit ratio 43%
+2026-05-01T10:05:12Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:05:13Z INFO [checkout-web] Session 21846 refreshed
+2026-05-01T10:05:16Z INFO [payments-api] POST /v1/charges 201 in 175ms
+2026-05-01T10:05:17Z INFO [inventory-svc] Cache hit ratio 19%
+2026-05-01T10:05:19Z INFO [report-worker] Job 32946 finished in 179ms
+2026-05-01T10:05:21Z INFO [report-worker] Job 86435 finished in 514ms
+2026-05-01T10:05:24Z INFO [inventory-svc] Cache hit ratio 2%
+2026-05-01T10:05:26Z INFO [inventory-svc] Reserved 45 items for order 67898
+2026-05-01T10:05:28Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:05:30Z INFO [payments-api] GET /v1/payments/84963 200 in 395ms
+2026-05-01T10:05:33Z INFO [inventory-svc] Reserved 51 items for order 96275
+2026-05-01T10:05:36Z INFO [payments-api] POST /v1/charges 201 in 857ms
+2026-05-01T10:05:38Z INFO [checkout-web] Rendered /checkout in 640ms
+2026-05-01T10:05:41Z INFO [checkout-web] Rendered /checkout in 647ms
+2026-05-01T10:05:43Z INFO [payments-api] POST /v1/charges 201 in 754ms
+2026-05-01T10:05:45Z INFO [auth-svc] Issued token for user 27322
+2026-05-01T10:05:47Z INFO [report-worker] Wrote 33 rows to warehouse
+2026-05-01T10:05:49Z INFO [inventory-svc] Cache hit ratio 60%
+2026-05-01T10:05:50Z INFO [checkout-web] Session 83048 refreshed
+2026-05-01T10:05:52Z INFO [payments-api] POST /v1/charges 201 in 554ms
+2026-05-01T10:05:55Z INFO [inventory-svc] Cache hit ratio 48%
+2026-05-01T10:05:56Z INFO [auth-svc] Issued token for user 83584
+2026-05-01T10:05:57Z INFO [payments-api] POST /v1/charges 201 in 722ms
+2026-05-01T10:05:58Z INFO [payments-api] GET /v1/payments/74569 200 in 316ms
+2026-05-01T10:06:01Z INFO [checkout-web] Session 58629 refreshed
+2026-05-01T10:06:04Z INFO [report-worker] Wrote 54 rows to warehouse
+2026-05-01T10:06:06Z INFO [report-worker] Wrote 89 rows to warehouse
+2026-05-01T10:06:08Z INFO [auth-svc] Issued token for user 57537
+2026-05-01T10:06:10Z INFO [report-worker] Wrote 36 rows to warehouse
+2026-05-01T10:06:11Z INFO [auth-svc] Issued token for user 37801
+2026-05-01T10:06:12Z INFO [payments-api] POST /v1/charges 201 in 254ms
+2026-05-01T10:06:15Z INFO [checkout-web] Rendered /checkout in 837ms
+2026-05-01T10:06:18Z INFO [payments-api] POST /v1/charges 201 in 884ms
+2026-05-01T10:06:19Z INFO [payments-api] GET /v1/payments/11947 200 in 139ms
+2026-05-01T10:06:20Z INFO [report-worker] Wrote 34 rows to warehouse
+2026-05-01T10:06:23Z INFO [auth-svc] Issued token for user 18330
+2026-05-01T10:06:25Z INFO [report-worker] Job 76039 finished in 467ms
+2026-05-01T10:06:26Z INFO [report-worker] Wrote 4 rows to warehouse
+2026-05-01T10:06:28Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:06:30Z INFO [payments-api] GET /v1/payments/89730 200 in 334ms
+2026-05-01T10:06:32Z INFO [report-worker] Wrote 68 rows to warehouse
+2026-05-01T10:06:35Z INFO [report-worker] Wrote 84 rows to warehouse
+2026-05-01T10:06:38Z INFO [checkout-web] Session 39949 refreshed
+2026-05-01T10:06:40Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:06:43Z INFO [inventory-svc] Cache hit ratio 9%
+2026-05-01T10:06:44Z INFO [payments-api] POST /v1/charges 201 in 103ms
+2026-05-01T10:06:47Z INFO [report-worker] Wrote 53 rows to warehouse
+2026-05-01T10:06:50Z INFO [auth-svc] Issued token for user 88696
+2026-05-01T10:06:53Z INFO [report-worker] Job 96079 finished in 163ms
+2026-05-01T10:06:54Z INFO [inventory-svc] Cache hit ratio 74%
+2026-05-01T10:06:56Z INFO [report-worker] Job 96223 finished in 628ms
+2026-05-01T10:06:57Z INFO [inventory-svc] Cache hit ratio 1%
+2026-05-01T10:06:58Z INFO [report-worker] Wrote 95 rows to warehouse
+2026-05-01T10:06:59Z INFO [payments-api] GET /v1/payments/65028 200 in 390ms
+2026-05-01T10:07:01Z INFO [inventory-svc] Cache hit ratio 77%
+2026-05-01T10:07:01Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 777ms
+2026-05-01T10:07:04Z INFO [payments-api] POST /v1/charges 201 in 458ms
+2026-05-01T10:07:04Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=15, max=20)
+2026-05-01T10:07:06Z INFO [auth-svc] Issued token for user 98895
+2026-05-01T10:07:06Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=51, max=20)
+2026-05-01T10:07:09Z INFO [payments-api] GET /v1/payments/49507 200 in 214ms
+2026-05-01T10:07:11Z INFO [inventory-svc] Reserved 96 items for order 75193
+2026-05-01T10:07:11Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 517ms
+2026-05-01T10:07:13Z INFO [payments-api] POST /v1/charges 201 in 887ms
+2026-05-01T10:07:15Z INFO [report-worker] Wrote 91 rows to warehouse
+2026-05-01T10:07:15Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=22, max=20)
+2026-05-01T10:07:18Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:07:18Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 410ms
+2026-05-01T10:07:20Z INFO [checkout-web] Session 32037 refreshed
+2026-05-01T10:07:20Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 799ms
+2026-05-01T10:07:23Z INFO [checkout-web] Rendered /checkout in 110ms
+2026-05-01T10:07:26Z INFO [payments-api] GET /v1/payments/92306 200 in 796ms
+2026-05-01T10:07:26Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=83, max=20)
+2026-05-01T10:07:29Z INFO [report-worker] Wrote 41 rows to warehouse
+2026-05-01T10:07:29Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=36, max=20)
+2026-05-01T10:07:32Z INFO [payments-api] POST /v1/charges 201 in 524ms
+2026-05-01T10:07:32Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=10, max=20)
+2026-05-01T10:07:35Z INFO [payments-api] POST /v1/charges 201 in 478ms
+2026-05-01T10:07:36Z INFO [auth-svc] Issued token for user 89299
+2026-05-01T10:07:38Z INFO [payments-api] POST /v1/charges 201 in 736ms
+2026-05-01T10:07:38Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=67, max=20)
+2026-05-01T10:07:41Z INFO [checkout-web] Session 47079 refreshed
+2026-05-01T10:07:41Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 813ms
+2026-05-01T10:07:43Z INFO [payments-api] POST /v1/charges 201 in 101ms
+2026-05-01T10:07:43Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 346ms
+2026-05-01T10:07:46Z INFO [checkout-web] Session 95990 refreshed
+2026-05-01T10:07:46Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 322ms
+2026-05-01T10:07:49Z INFO [inventory-svc] Reserved 68 items for order 99838
+2026-05-01T10:07:52Z INFO [inventory-svc] Reserved 24 items for order 50483
+2026-05-01T10:07:52Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=18, max=20)
+2026-05-01T10:07:53Z INFO [payments-api] POST /v1/charges 201 in 869ms
+2026-05-01T10:07:56Z INFO [payments-api] POST /v1/charges 201 in 789ms
+2026-05-01T10:07:56Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 856ms
+2026-05-01T10:07:59Z INFO [auth-svc] Issued token for user 57749
+2026-05-01T10:08:02Z INFO [inventory-svc] Cache hit ratio 31%
+2026-05-01T10:08:04Z INFO [checkout-web] Session 84766 refreshed
+2026-05-01T10:08:04Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=54, max=20)
+2026-05-01T10:08:05Z INFO [checkout-web] Rendered /checkout in 898ms
+2026-05-01T10:08:08Z INFO [payments-api] GET /v1/payments/20993 200 in 296ms
+2026-05-01T10:08:08Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 855ms
+2026-05-01T10:08:09Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:08:09Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=29, max=20)
+2026-05-01T10:08:10Z INFO [inventory-svc] Reserved 43 items for order 95191
+2026-05-01T10:08:10Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=90, max=20)
+2026-05-01T10:08:11Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:08:11Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 566ms
+2026-05-01T10:08:13Z INFO [payments-api] POST /v1/charges 201 in 248ms
+2026-05-01T10:08:13Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=64, max=20)
+2026-05-01T10:08:16Z INFO [report-worker] Job 77551 finished in 652ms
+2026-05-01T10:08:16Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=46, max=20)
+2026-05-01T10:08:17Z INFO [report-worker] Wrote 86 rows to warehouse
+2026-05-01T10:08:18Z INFO [report-worker] Job 71621 finished in 404ms
+2026-05-01T10:08:20Z INFO [payments-api] POST /v1/charges 201 in 812ms
+2026-05-01T10:08:21Z INFO [report-worker] Wrote 46 rows to warehouse
+2026-05-01T10:08:22Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:08:24Z INFO [payments-api] POST /v1/charges 201 in 211ms
+2026-05-01T10:08:24Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=70, max=20)
+2026-05-01T10:08:26Z INFO [inventory-svc] Reserved 25 items for order 94790
+2026-05-01T10:08:27Z INFO [inventory-svc] Cache hit ratio 56%
+2026-05-01T10:08:29Z INFO [inventory-svc] Reserved 48 items for order 75211
+2026-05-01T10:08:29Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 749ms
+2026-05-01T10:08:31Z INFO [report-worker] Job 48504 finished in 563ms
+2026-05-01T10:08:31Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=78, max=20)
+2026-05-01T10:08:34Z INFO [auth-svc] Issued token for user 68183
+2026-05-01T10:08:36Z INFO [report-worker] Wrote 8 rows to warehouse
+2026-05-01T10:08:38Z INFO [report-worker] Job 28714 finished in 36ms
+2026-05-01T10:08:38Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 73ms
+2026-05-01T10:08:40Z INFO [inventory-svc] Cache hit ratio 78%
+2026-05-01T10:08:40Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=98, max=20)
+2026-05-01T10:08:41Z INFO [report-worker] Job 58096 finished in 547ms
+2026-05-01T10:08:41Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 31ms
+2026-05-01T10:08:44Z INFO [auth-svc] Issued token for user 44116
+2026-05-01T10:08:46Z INFO [auth-svc] Issued token for user 27790
+2026-05-01T10:08:48Z INFO [payments-api] POST /v1/charges 201 in 688ms
+2026-05-01T10:08:48Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=92, max=20)
+2026-05-01T10:08:51Z INFO [checkout-web] Session 39391 refreshed
+2026-05-01T10:08:52Z INFO [auth-svc] Issued token for user 82616
+2026-05-01T10:08:55Z INFO [checkout-web] Rendered /checkout in 72ms
+2026-05-01T10:08:58Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:08:58Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 465ms
+2026-05-01T10:09:01Z INFO [inventory-svc] Reserved 82 items for order 82260
+2026-05-01T10:09:02Z INFO [auth-svc] Issued token for user 26274
+2026-05-01T10:09:02Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=45, max=20)
+2026-05-01T10:09:05Z INFO [inventory-svc] Reserved 82 items for order 35729
+2026-05-01T10:09:05Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=12, max=20)
+2026-05-01T10:09:08Z INFO [checkout-web] Rendered /checkout in 180ms
+2026-05-01T10:09:11Z INFO [payments-api] GET /v1/payments/15958 200 in 88ms
+2026-05-01T10:09:11Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 790ms
+2026-05-01T10:09:14Z INFO [payments-api] POST /v1/charges 201 in 647ms
+2026-05-01T10:09:14Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 829ms
+2026-05-01T10:09:16Z INFO [auth-svc] Issued token for user 17852
+2026-05-01T10:09:16Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 353ms
+2026-05-01T10:09:18Z INFO [inventory-svc] Cache hit ratio 98%
+2026-05-01T10:09:18Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=16, max=20)
+2026-05-01T10:09:20Z INFO [auth-svc] Issued token for user 22689
+2026-05-01T10:09:20Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=42, max=20)
+2026-05-01T10:09:23Z INFO [inventory-svc] Reserved 64 items for order 30885
+2026-05-01T10:09:23Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=12, max=20)
+2026-05-01T10:09:25Z INFO [report-worker] Wrote 75 rows to warehouse
+2026-05-01T10:09:25Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=87, max=20)
+2026-05-01T10:09:27Z INFO [inventory-svc] Reserved 56 items for order 24089
+2026-05-01T10:09:27Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=47, max=20)
+2026-05-01T10:09:28Z INFO [auth-svc] Issued token for user 83638
+2026-05-01T10:09:28Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=98, max=20)
+2026-05-01T10:09:31Z INFO [inventory-svc] Reserved 51 items for order 22672
+2026-05-01T10:09:34Z INFO [inventory-svc] Reserved 66 items for order 88966
+2026-05-01T10:09:34Z ERROR [payments-api] HikariPool-1 - Connection is not available, request timed out after 145ms
+2026-05-01T10:09:37Z INFO [auth-svc] Issued token for user 77568
+2026-05-01T10:09:38Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:09:38Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=48, max=20)
+2026-05-01T10:09:40Z INFO [payments-api] POST /v1/charges 201 in 602ms
+2026-05-01T10:09:43Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:09:43Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=81, max=20)
+2026-05-01T10:09:46Z INFO [report-worker] Wrote 32 rows to warehouse
+2026-05-01T10:09:47Z INFO [checkout-web] Rendered /checkout in 456ms
+2026-05-01T10:09:49Z INFO [report-worker] Wrote 91 rows to warehouse
+2026-05-01T10:09:49Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=68, max=20)
+2026-05-01T10:09:51Z INFO [inventory-svc] Reserved 44 items for order 79878
+2026-05-01T10:09:54Z INFO [inventory-svc] Cache hit ratio 36%
+2026-05-01T10:09:54Z ERROR [payments-api] Failed to acquire connection: connection pool exhausted (active=91, max=20)
+2026-05-01T10:09:55Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:09:57Z INFO [inventory-svc] Reserved 70 items for order 98686
+2026-05-01T10:09:59Z INFO [checkout-web] Session 47700 refreshed

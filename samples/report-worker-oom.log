@@ -1,0 +1,359 @@
+2026-05-01T10:00:00Z INFO [inventory-svc] Cache hit ratio 69%
+2026-05-01T10:00:03Z INFO [inventory-svc] Reserved 95 items for order 90698
+2026-05-01T10:00:04Z INFO [payments-api] GET /v1/payments/40518 200 in 658ms
+2026-05-01T10:00:06Z INFO [auth-svc] Issued token for user 28018
+2026-05-01T10:00:07Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:00:09Z INFO [inventory-svc] Cache hit ratio 99%
+2026-05-01T10:00:12Z INFO [checkout-web] Rendered /checkout in 184ms
+2026-05-01T10:00:13Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:00:13Z WARN [auth-svc] Slow request took 1581ms
+2026-05-01T10:00:16Z INFO [payments-api] POST /v1/charges 201 in 296ms
+2026-05-01T10:00:18Z INFO [checkout-web] Session 35272 refreshed
+2026-05-01T10:00:21Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:00:23Z INFO [report-worker] Job 90079 finished in 184ms
+2026-05-01T10:00:25Z INFO [report-worker] Wrote 86 rows to warehouse
+2026-05-01T10:00:26Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:00:28Z INFO [inventory-svc] Cache hit ratio 93%
+2026-05-01T10:00:30Z INFO [inventory-svc] Reserved 16 items for order 97528
+2026-05-01T10:00:31Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:00:33Z INFO [inventory-svc] Reserved 62 items for order 27507
+2026-05-01T10:00:36Z INFO [report-worker] Wrote 61 rows to warehouse
+2026-05-01T10:00:39Z INFO [checkout-web] Rendered /checkout in 701ms
+2026-05-01T10:00:42Z INFO [inventory-svc] Reserved 8 items for order 24707
+2026-05-01T10:00:45Z INFO [checkout-web] Rendered /checkout in 173ms
+2026-05-01T10:00:48Z INFO [checkout-web] Session 76895 refreshed
+2026-05-01T10:00:50Z INFO [checkout-web] Session 83912 refreshed
+2026-05-01T10:00:53Z INFO [inventory-svc] Reserved 1 items for order 43352
+2026-05-01T10:00:56Z INFO [payments-api] GET /v1/payments/55158 200 in 438ms
+2026-05-01T10:00:57Z INFO [payments-api] POST /v1/charges 201 in 37ms
+2026-05-01T10:00:58Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:01:01Z INFO [report-worker] Job 55582 finished in 674ms
+2026-05-01T10:01:04Z INFO [auth-svc] Issued token for user 39188
+2026-05-01T10:01:06Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:01:08Z INFO [checkout-web] Session 24790 refreshed
+2026-05-01T10:01:10Z INFO [report-worker] Job 37011 finished in 251ms
+2026-05-01T10:01:11Z INFO [auth-svc] Issued token for user 15798
+2026-05-01T10:01:14Z INFO [checkout-web] Rendered /checkout in 148ms
+2026-05-01T10:01:17Z INFO [report-worker] Wrote 99 rows to warehouse
+2026-05-01T10:01:19Z INFO [checkout-web] Session 96535 refreshed
+2026-05-01T10:01:21Z INFO [inventory-svc] Reserved 95 items for order 87550
+2026-05-01T10:01:24Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:01:27Z INFO [inventory-svc] Cache hit ratio 39%
+2026-05-01T10:01:30Z INFO [auth-svc] Issued token for user 39536
+2026-05-01T10:01:31Z INFO [auth-svc] Issued token for user 64090
+2026-05-01T10:01:32Z INFO [auth-svc] Issued token for user 36651
+2026-05-01T10:01:34Z INFO [inventory-svc] Reserved 7 items for order 34966
+2026-05-01T10:01:37Z INFO [report-worker] Job 19539 finished in 899ms
+2026-05-01T10:01:40Z INFO [report-worker] Job 37379 finished in 495ms
+2026-05-01T10:01:41Z INFO [checkout-web] Rendered /checkout in 764ms
+2026-05-01T10:01:43Z INFO [checkout-web] Rendered /checkout in 411ms
+2026-05-01T10:01:45Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:01:47Z INFO [report-worker] Wrote 93 rows to warehouse
+2026-05-01T10:01:49Z INFO [checkout-web] Session 64254 refreshed
+2026-05-01T10:01:50Z INFO [checkout-web] Rendered /checkout in 272ms
+2026-05-01T10:01:52Z INFO [inventory-svc] Reserved 30 items for order 53236
+2026-05-01T10:01:53Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:01:55Z INFO [auth-svc] Issued token for user 56160
+2026-05-01T10:01:58Z INFO [auth-svc] Issued token for user 94123
+2026-05-01T10:01:59Z INFO [payments-api] GET /v1/payments/28021 200 in 427ms
+2026-05-01T10:02:02Z INFO [checkout-web] Rendered /checkout in 228ms
+2026-05-01T10:02:05Z INFO [report-worker] Wrote 3 rows to warehouse
+2026-05-01T10:02:05Z WARN [report-worker] Slow request took 1564ms
+2026-05-01T10:02:07Z INFO [payments-api] GET /v1/payments/46010 200 in 547ms
+2026-05-01T10:02:08Z INFO [report-worker] Wrote 14 rows to warehouse
+2026-05-01T10:02:11Z INFO [checkout-web] Rendered /checkout in 201ms
+2026-05-01T10:02:13Z INFO [inventory-svc] Cache hit ratio 52%
+2026-05-01T10:02:14Z INFO [checkout-web] Session 20566 refreshed
+2026-05-01T10:02:17Z INFO [payments-api] GET /v1/payments/59710 200 in 420ms
+2026-05-01T10:02:18Z INFO [payments-api] GET /v1/payments/75517 200 in 89ms
+2026-05-01T10:02:20Z INFO [report-worker] Job 15577 finished in 545ms
+2026-05-01T10:02:23Z INFO [report-worker] Wrote 10 rows to warehouse
+2026-05-01T10:02:25Z INFO [report-worker] Job 51220 finished in 188ms
+2026-05-01T10:02:28Z INFO [checkout-web] Session 49226 refreshed
+2026-05-01T10:02:31Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:02:34Z INFO [inventory-svc] Reserved 30 items for order 67290
+2026-05-01T10:02:36Z INFO [report-worker] Wrote 4 rows to warehouse
+2026-05-01T10:02:38Z INFO [auth-svc] Issued token for user 82487
+2026-05-01T10:02:41Z INFO [report-worker] Wrote 38 rows to warehouse
+2026-05-01T10:02:44Z INFO [payments-api] GET /v1/payments/30214 200 in 279ms
+2026-05-01T10:02:47Z INFO [checkout-web] Session 57277 refreshed
+2026-05-01T10:02:49Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:02:50Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:02:51Z INFO [payments-api] POST /v1/charges 201 in 572ms
+2026-05-01T10:02:53Z INFO [auth-svc] Issued token for user 64238
+2026-05-01T10:02:56Z INFO [report-worker] Job 78302 finished in 590ms
+2026-05-01T10:02:57Z INFO [checkout-web] Session 45180 refreshed
+2026-05-01T10:02:58Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:03:00Z INFO [inventory-svc] Reserved 64 items for order 91924
+2026-05-01T10:03:01Z INFO [auth-svc] Issued token for user 49932
+2026-05-01T10:03:03Z INFO [report-worker] Wrote 57 rows to warehouse
+2026-05-01T10:03:06Z INFO [report-worker] Job 52030 finished in 312ms
+2026-05-01T10:03:07Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:03:10Z INFO [auth-svc] Issued token for user 59290
+2026-05-01T10:03:12Z INFO [inventory-svc] Reserved 76 items for order 36188
+2026-05-01T10:03:13Z INFO [report-worker] Job 70505 finished in 749ms
+2026-05-01T10:03:15Z INFO [payments-api] POST /v1/charges 201 in 694ms
+2026-05-01T10:03:16Z INFO [inventory-svc] Reserved 49 items for order 65460
+2026-05-01T10:03:19Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:03:20Z INFO [inventory-svc] Reserved 85 items for order 42536
+2026-05-01T10:03:21Z INFO [report-worker] Job 94545 finished in 581ms
+2026-05-01T10:03:23Z INFO [auth-svc] Issued token for user 22924
+2026-05-01T10:03:26Z INFO [report-worker] Job 59036 finished in 461ms
+2026-05-01T10:03:29Z INFO [report-worker] Job 13219 finished in 358ms
+2026-05-01T10:03:31Z INFO [payments-api] GET /v1/payments/28569 200 in 856ms
+2026-05-01T10:03:33Z INFO [checkout-web] Session 72411 refreshed
+2026-05-01T10:03:36Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:03:37Z INFO [payments-api] POST /v1/charges 201 in 668ms
+2026-05-01T10:03:40Z INFO [checkout-web] Rendered /checkout in 570ms
+2026-05-01T10:03:42Z INFO [checkout-web] Session 34176 refreshed
+2026-05-01T10:03:44Z INFO [auth-svc] Issued token for user 90492
+2026-05-01T10:03:46Z INFO [auth-svc] Issued token for user 38153
+2026-05-01T10:03:49Z INFO [payments-api] GET /v1/payments/80371 200 in 823ms
+2026-05-01T10:03:50Z INFO [auth-svc] Issued token for user 97910
+2026-05-01T10:03:53Z INFO [inventory-svc] Cache hit ratio 76%
+2026-05-01T10:03:55Z INFO [auth-svc] Issued token for user 98288
+2026-05-01T10:03:58Z INFO [report-worker] Job 27556 finished in 693ms
+2026-05-01T10:04:00Z INFO [payments-api] GET /v1/payments/28528 200 in 387ms
+2026-05-01T10:04:03Z INFO [checkout-web] Session 34347 refreshed
+2026-05-01T10:04:06Z INFO [checkout-web] Rendered /checkout in 506ms
+2026-05-01T10:04:08Z INFO [report-worker] Job 57059 finished in 891ms
+2026-05-01T10:04:09Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:04:11Z INFO [auth-svc] Issued token for user 84107
+2026-05-01T10:04:12Z INFO [inventory-svc] Reserved 69 items for order 39470
+2026-05-01T10:04:14Z INFO [report-worker] Wrote 15 rows to warehouse
+2026-05-01T10:04:16Z INFO [report-worker] Wrote 98 rows to warehouse
+2026-05-01T10:04:19Z INFO [checkout-web] Session 95678 refreshed
+2026-05-01T10:04:20Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:04:21Z INFO [checkout-web] Rendered /checkout in 835ms
+2026-05-01T10:04:24Z INFO [report-worker] Wrote 18 rows to warehouse
+2026-05-01T10:04:25Z INFO [payments-api] POST /v1/charges 201 in 550ms
+2026-05-01T10:04:27Z INFO [inventory-svc] Cache hit ratio 66%
+2026-05-01T10:04:30Z INFO [payments-api] GET /v1/payments/63948 200 in 773ms
+2026-05-01T10:04:33Z INFO [checkout-web] Rendered /checkout in 260ms
+2026-05-01T10:04:34Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:04:36Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:04:39Z INFO [inventory-svc] Cache hit ratio 42%
+2026-05-01T10:04:42Z INFO [payments-api] POST /v1/charges 201 in 655ms
+2026-05-01T10:04:43Z INFO [report-worker] Wrote 28 rows to warehouse
+2026-05-01T10:04:45Z INFO [inventory-svc] Cache hit ratio 17%
+2026-05-01T10:04:47Z INFO [inventory-svc] Reserved 81 items for order 23051
+2026-05-01T10:04:49Z INFO [payments-api] GET /v1/payments/30707 200 in 883ms
+2026-05-01T10:04:51Z INFO [checkout-web] Rendered /checkout in 670ms
+2026-05-01T10:04:53Z INFO [payments-api] POST /v1/charges 201 in 261ms
+2026-05-01T10:04:56Z INFO [checkout-web] Rendered /checkout in 410ms
+2026-05-01T10:04:57Z INFO [auth-svc] Issued token for user 22475
+2026-05-01T10:04:58Z INFO [checkout-web] Rendered /checkout in 536ms
+2026-05-01T10:04:58Z WARN [checkout-web] Slow request took 1712ms
+2026-05-01T10:05:00Z INFO [payments-api] POST /v1/charges 201 in 715ms
+2026-05-01T10:05:02Z INFO [payments-api] GET /v1/payments/51071 200 in 110ms
+2026-05-01T10:05:03Z INFO [auth-svc] Issued token for user 98753
+2026-05-01T10:05:06Z INFO [payments-api] GET /v1/payments/56030 200 in 455ms
+2026-05-01T10:05:09Z INFO [checkout-web] Session 99989 refreshed
+2026-05-01T10:05:10Z INFO [payments-api] GET /v1/payments/26142 200 in 775ms
+2026-05-01T10:05:12Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:05:13Z INFO [checkout-web] Session 13515 refreshed
+2026-05-01T10:05:14Z INFO [report-worker] Job 61347 finished in 770ms
+2026-05-01T10:05:15Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:05:16Z INFO [report-worker] Job 51480 finished in 374ms
+2026-05-01T10:05:19Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:05:20Z INFO [payments-api] GET /v1/payments/44365 200 in 19ms
+2026-05-01T10:05:21Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:05:24Z INFO [auth-svc] Issued token for user 80328
+2026-05-01T10:05:26Z INFO [payments-api] POST /v1/charges 201 in 85ms
+2026-05-01T10:05:27Z INFO [report-worker] Wrote 82 rows to warehouse
+2026-05-01T10:05:30Z INFO [payments-api] POST /v1/charges 201 in 720ms
+2026-05-01T10:05:31Z INFO [payments-api] GET /v1/payments/66948 200 in 93ms
+2026-05-01T10:05:34Z INFO [payments-api] POST /v1/charges 201 in 687ms
+2026-05-01T10:05:35Z INFO [checkout-web] Rendered /checkout in 172ms
+2026-05-01T10:05:38Z INFO [inventory-svc] Reserved 96 items for order 26637
+2026-05-01T10:05:40Z INFO [payments-api] GET /v1/payments/66272 200 in 348ms
+2026-05-01T10:05:42Z INFO [report-worker] Job 69663 finished in 513ms
+2026-05-01T10:05:44Z INFO [report-worker] Job 30618 finished in 381ms
+2026-05-01T10:05:47Z INFO [payments-api] GET /v1/payments/76692 200 in 763ms
+2026-05-01T10:05:48Z INFO [checkout-web] Rendered /checkout in 488ms
+2026-05-01T10:05:49Z INFO [payments-api] POST /v1/charges 201 in 234ms
+2026-05-01T10:05:52Z INFO [inventory-svc] Cache hit ratio 74%
+2026-05-01T10:05:55Z INFO [payments-api] GET /v1/payments/77603 200 in 233ms
+2026-05-01T10:05:56Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:05:58Z INFO [payments-api] POST /v1/charges 201 in 210ms
+2026-05-01T10:06:01Z INFO [report-worker] Job 58270 finished in 480ms
+2026-05-01T10:06:02Z INFO [report-worker] Job 10835 finished in 159ms
+2026-05-01T10:06:05Z INFO [inventory-svc] Reserved 98 items for order 10191
+2026-05-01T10:06:08Z INFO [inventory-svc] Reserved 31 items for order 79443
+2026-05-01T10:06:09Z INFO [checkout-web] Session 15754 refreshed
+2026-05-01T10:06:12Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:06:13Z INFO [auth-svc] Issued token for user 84425
+2026-05-01T10:06:14Z INFO [checkout-web] Session 51288 refreshed
+2026-05-01T10:06:17Z INFO [inventory-svc] Cache hit ratio 30%
+2026-05-01T10:06:18Z INFO [checkout-web] Rendered /checkout in 164ms
+2026-05-01T10:06:20Z INFO [auth-svc] Issued token for user 56961
+2026-05-01T10:06:22Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:06:25Z INFO [inventory-svc] Reserved 19 items for order 52964
+2026-05-01T10:06:26Z INFO [inventory-svc] Cache hit ratio 87%
+2026-05-01T10:06:27Z INFO [payments-api] POST /v1/charges 201 in 880ms
+2026-05-01T10:06:28Z INFO [payments-api] POST /v1/charges 201 in 109ms
+2026-05-01T10:06:29Z INFO [checkout-web] Rendered /checkout in 848ms
+2026-05-01T10:06:32Z INFO [payments-api] POST /v1/charges 201 in 837ms
+2026-05-01T10:06:33Z INFO [auth-svc] Issued token for user 53456
+2026-05-01T10:06:35Z INFO [payments-api] GET /v1/payments/66774 200 in 592ms
+2026-05-01T10:06:36Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:06:38Z INFO [inventory-svc] Cache hit ratio 79%
+2026-05-01T10:06:39Z INFO [inventory-svc] Cache hit ratio 62%
+2026-05-01T10:06:41Z INFO [auth-svc] Issued token for user 36143
+2026-05-01T10:06:44Z INFO [checkout-web] Rendered /checkout in 396ms
+2026-05-01T10:06:46Z INFO [inventory-svc] Cache hit ratio 24%
+2026-05-01T10:06:49Z INFO [checkout-web] Rendered /checkout in 835ms
+2026-05-01T10:06:51Z INFO [report-worker] Wrote 30 rows to warehouse
+2026-05-01T10:06:52Z INFO [checkout-web] Rendered /checkout in 277ms
+2026-05-01T10:06:53Z INFO [report-worker] Wrote 23 rows to warehouse
+2026-05-01T10:06:55Z INFO [inventory-svc] Reserved 73 items for order 56095
+2026-05-01T10:06:58Z INFO [checkout-web] Session 50508 refreshed
+2026-05-01T10:06:59Z INFO [payments-api] GET /v1/payments/38679 200 in 621ms
+2026-05-01T10:07:00Z INFO [inventory-svc] Reserved 44 items for order 27103
+2026-05-01T10:07:02Z INFO [payments-api] GET /v1/payments/86888 200 in 156ms
+2026-05-01T10:07:05Z INFO [inventory-svc] Reserved 51 items for order 96787
+2026-05-01T10:07:05Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:07Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:07:09Z INFO [checkout-web] Rendered /checkout in 392ms
+2026-05-01T10:07:09Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 85082
+2026-05-01T10:07:12Z INFO [payments-api] GET /v1/payments/51709 200 in 621ms
+2026-05-01T10:07:12Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:13Z INFO [checkout-web] Session 32005 refreshed
+2026-05-01T10:07:13Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:14Z INFO [checkout-web] Rendered /checkout in 363ms
+2026-05-01T10:07:14Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:16Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:07:16Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 69151
+2026-05-01T10:07:17Z INFO [inventory-svc] Reserved 14 items for order 44226
+2026-05-01T10:07:17Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:18Z INFO [inventory-svc] Cache hit ratio 56%
+2026-05-01T10:07:18Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:20Z INFO [checkout-web] Rendered /checkout in 424ms
+2026-05-01T10:07:20Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:21Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:07:21Z WARN [auth-svc] Slow request took 1089ms
+2026-05-01T10:07:21Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:22Z INFO [checkout-web] Session 72071 refreshed
+2026-05-01T10:07:22Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:25Z INFO [report-worker] Wrote 49 rows to warehouse
+2026-05-01T10:07:25Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:26Z INFO [inventory-svc] Reserved 13 items for order 97486
+2026-05-01T10:07:26Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:29Z INFO [payments-api] POST /v1/charges 201 in 843ms
+2026-05-01T10:07:31Z INFO [report-worker] Job 49171 finished in 492ms
+2026-05-01T10:07:32Z INFO [report-worker] Job 68856 finished in 128ms
+2026-05-01T10:07:32Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 35260
+2026-05-01T10:07:33Z INFO [auth-svc] Issued token for user 67067
+2026-05-01T10:07:36Z INFO [inventory-svc] Cache hit ratio 12%
+2026-05-01T10:07:36Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:38Z INFO [payments-api] POST /v1/charges 201 in 120ms
+2026-05-01T10:07:38Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 83752
+2026-05-01T10:07:40Z INFO [report-worker] Wrote 50 rows to warehouse
+2026-05-01T10:07:40Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:42Z INFO [checkout-web] Session 61877 refreshed
+2026-05-01T10:07:42Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:44Z INFO [inventory-svc] Cache hit ratio 90%
+2026-05-01T10:07:45Z INFO [checkout-web] Session 68079 refreshed
+2026-05-01T10:07:45Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 67896
+2026-05-01T10:07:47Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:07:47Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:48Z INFO [checkout-web] Rendered /checkout in 857ms
+2026-05-01T10:07:48Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:50Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:07:50Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:07:53Z INFO [inventory-svc] Cache hit ratio 96%
+2026-05-01T10:07:53Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 16507
+2026-05-01T10:07:56Z INFO [checkout-web] Rendered /checkout in 667ms
+2026-05-01T10:07:59Z INFO [payments-api] GET /v1/payments/27342 200 in 490ms
+2026-05-01T10:08:00Z INFO [inventory-svc] Cache hit ratio 36%
+2026-05-01T10:08:00Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:08:02Z INFO [inventory-svc] Cache hit ratio 1%
+2026-05-01T10:08:04Z INFO [report-worker] Wrote 14 rows to warehouse
+2026-05-01T10:08:04Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:08:06Z INFO [inventory-svc] Reserved 98 items for order 77802
+2026-05-01T10:08:06Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:08:07Z INFO [payments-api] POST /v1/charges 201 in 307ms
+2026-05-01T10:08:10Z INFO [report-worker] Job 39145 finished in 356ms
+2026-05-01T10:08:13Z INFO [inventory-svc] Cache hit ratio 85%
+2026-05-01T10:08:13Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 26769
+2026-05-01T10:08:15Z INFO [report-worker] Job 53992 finished in 701ms
+2026-05-01T10:08:15Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:08:17Z INFO [report-worker] Wrote 61 rows to warehouse
+2026-05-01T10:08:20Z INFO [report-worker] Job 35499 finished in 488ms
+2026-05-01T10:08:23Z INFO [inventory-svc] Cache hit ratio 18%
+2026-05-01T10:08:23Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:08:24Z INFO [payments-api] POST /v1/charges 201 in 345ms
+2026-05-01T10:08:24Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:08:25Z INFO [report-worker] Job 21539 finished in 506ms
+2026-05-01T10:08:27Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:08:28Z INFO [inventory-svc] Reserved 1 items for order 98702
+2026-05-01T10:08:28Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:08:30Z INFO [report-worker] Wrote 6 rows to warehouse
+2026-05-01T10:08:30Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:08:32Z INFO [inventory-svc] Reserved 3 items for order 62873
+2026-05-01T10:08:33Z INFO [checkout-web] Rendered /checkout in 608ms
+2026-05-01T10:08:34Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:08:37Z INFO [payments-api] GET /v1/payments/25176 200 in 54ms
+2026-05-01T10:08:37Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:08:40Z INFO [payments-api] POST /v1/charges 201 in 435ms
+2026-05-01T10:08:40Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 23751
+2026-05-01T10:08:43Z INFO [report-worker] Job 24943 finished in 294ms
+2026-05-01T10:08:45Z INFO [report-worker] Job 63707 finished in 371ms
+2026-05-01T10:08:45Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 73001
+2026-05-01T10:08:46Z INFO [payments-api] GET /v1/payments/21665 200 in 692ms
+2026-05-01T10:08:47Z INFO [payments-api] GET /v1/payments/23276 200 in 745ms
+2026-05-01T10:08:47Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:08:48Z INFO [checkout-web] Rendered /checkout in 877ms
+2026-05-01T10:08:48Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 16014
+2026-05-01T10:08:49Z INFO [checkout-web] Session 67372 refreshed
+2026-05-01T10:08:51Z INFO [inventory-svc] Reserved 52 items for order 62530
+2026-05-01T10:08:51Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:08:54Z INFO [checkout-web] Rendered /checkout in 140ms
+2026-05-01T10:08:56Z INFO [report-worker] Wrote 49 rows to warehouse
+2026-05-01T10:08:59Z INFO [checkout-web] Session 24802 refreshed
+2026-05-01T10:08:59Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:09:02Z INFO [report-worker] Job 54341 finished in 690ms
+2026-05-01T10:09:03Z INFO [auth-svc] Issued token for user 55318
+2026-05-01T10:09:03Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 94331
+2026-05-01T10:09:06Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:09:06Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:09:07Z INFO [report-worker] Wrote 11 rows to warehouse
+2026-05-01T10:09:09Z INFO [payments-api] POST /v1/charges 201 in 462ms
+2026-05-01T10:09:10Z INFO [payments-api] POST /v1/charges 201 in 427ms
+2026-05-01T10:09:13Z INFO [report-worker] Wrote 27 rows to warehouse
+2026-05-01T10:09:13Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:09:15Z INFO [inventory-svc] Cache hit ratio 47%
+2026-05-01T10:09:15Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 54742
+2026-05-01T10:09:18Z INFO [inventory-svc] Cache hit ratio 6%
+2026-05-01T10:09:18Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:09:19Z INFO [checkout-web] Rendered /checkout in 877ms
+2026-05-01T10:09:22Z INFO [inventory-svc] Reserved 6 items for order 64325
+2026-05-01T10:09:25Z INFO [payments-api] POST /v1/charges 201 in 473ms
+2026-05-01T10:09:25Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:09:26Z INFO [report-worker] Wrote 62 rows to warehouse
+2026-05-01T10:09:27Z INFO [report-worker] Job 26827 finished in 753ms
+2026-05-01T10:09:29Z INFO [report-worker] Wrote 89 rows to warehouse
+2026-05-01T10:09:29Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:09:30Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:09:33Z INFO [checkout-web] Rendered /checkout in 219ms
+2026-05-01T10:09:33Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 95208
+2026-05-01T10:09:36Z INFO [report-worker] Wrote 98 rows to warehouse
+2026-05-01T10:09:36Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:09:38Z INFO [payments-api] GET /v1/payments/59921 200 in 30ms
+2026-05-01T10:09:38Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:09:41Z INFO [inventory-svc] Reserved 89 items for order 18130
+2026-05-01T10:09:41Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 69322
+2026-05-01T10:09:44Z INFO [report-worker] Job 94819 finished in 765ms
+2026-05-01T10:09:44Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:09:46Z INFO [auth-svc] GET /healthz 200
+2026-05-01T10:09:46Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:09:47Z INFO [inventory-svc] Reserved 38 items for order 35362
+2026-05-01T10:09:48Z INFO [checkout-web] Rendered /checkout in 757ms
+2026-05-01T10:09:48Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:09:50Z INFO [payments-api] POST /v1/charges 201 in 482ms
+2026-05-01T10:09:50Z ERROR [report-worker] java.lang.OutOfMemoryError: Java heap space while building report 91968
+2026-05-01T10:09:53Z INFO [inventory-svc] Cache hit ratio 71%
+2026-05-01T10:09:55Z INFO [report-worker] Job 78236 finished in 193ms
+2026-05-01T10:09:55Z ERROR [report-worker] Container killed: OOMKilled exit code 137
+2026-05-01T10:09:56Z INFO [inventory-svc] Cache hit ratio 28%
+2026-05-01T10:09:58Z INFO [report-worker] Job 97679 finished in 122ms
